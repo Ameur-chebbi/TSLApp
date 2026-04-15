@@ -1,0 +1,70 @@
+﻿flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/dataset/Demandes/
+    - assets/dataset/Destinations/
+    - assets/dataset/Famille/
+    - assets/dataset/Jours/
+    - assets/dataset/Transport/
+    - assets/dataset/Demandes/3aslema/
+    - assets/dataset/Demandes/5adamet/
+    - assets/dataset/Demandes/assam/
+    - assets/dataset/Demandes/barnamjk/
+    - assets/dataset/Demandes/chabeb/
+    - assets/dataset/Demandes/cv/
+    - assets/dataset/Demandes/demande/
+    - assets/dataset/Demandes/enti/
+    - assets/dataset/Demandes/labes/
+    - assets/dataset/Demandes/lyoum/
+    - assets/dataset/Demandes/mar7ba/
+    - assets/dataset/Demandes/n3awnek/
+    - assets/dataset/Demandes/nekteblk/
+    - assets/dataset/Demandes/non/
+    - assets/dataset/Demandes/oui/
+    - assets/dataset/Demandes/radio/
+    - assets/dataset/Demandes/se7a/
+    - assets/dataset/Demandes/siye7a/
+    - assets/dataset/Demandes/t7eb/
+    - assets/dataset/Demandes/ta3lim/
+    - assets/dataset/Demandes/ta3raf/
+    - assets/dataset/Demandes/ta9ra/
+    - assets/dataset/Demandes/telvza/
+    - assets/dataset/Demandes/tha9afa/
+    - assets/dataset/Destinations/baladya/
+    - assets/dataset/Destinations/banka/
+    - assets/dataset/Destinations/bousta/
+    - assets/dataset/Destinations/dar/
+    - assets/dataset/Destinations/ma7kma/
+    - assets/dataset/Destinations/mostawsaf/
+    - assets/dataset/Destinations/sbitar/
+    - assets/dataset/Destinations/wzara/
+    - assets/dataset/Famille/3ayla/
+    - assets/dataset/Famille/5al-3am/
+    - assets/dataset/Famille/5ou/
+    - assets/dataset/Famille/bent/
+    - assets/dataset/Famille/bou/
+    - assets/dataset/Famille/eben/
+    - assets/dataset/Famille/jad/
+    - assets/dataset/Famille/jadda/
+    - assets/dataset/Famille/mar2a/
+    - assets/dataset/Famille/o5t/
+    - assets/dataset/Famille/om/
+    - assets/dataset/Famille/tfol/
+    - assets/dataset/Jours/5mis/
+    - assets/dataset/Jours/a7ad/
+    - assets/dataset/Jours/erb3a/
+    - assets/dataset/Jours/jom3a/
+    - assets/dataset/Jours/sebt/
+    - assets/dataset/Jours/thleth/
+    - assets/dataset/Jours/thnin/
+    - assets/dataset/Transport/car/
+    - assets/dataset/Transport/karhba/
+    - assets/dataset/Transport/louage/
+    - assets/dataset/Transport/métro/
+    - assets/dataset/Transport/taxi/
+    - assets/dataset/Transport/train/
+
+
+
